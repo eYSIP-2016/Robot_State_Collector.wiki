@@ -1,3 +1,7 @@
+### **June 17,2016**  
+ started programming to store data using interrupt.   
+
+
 ## June 16, 2016   
 1. Learned following topics from datasheet of ATMEGA2560.    
   1. Interrupts and its associated register.  
@@ -11,5 +15,4 @@
 1. Installed Ubuntu 16.04 on my laptop.  
 2. Got familiar with Ubuntu.  
 
-### **June 17,2016**  
- started programming to store data using interrupt.  
+ 

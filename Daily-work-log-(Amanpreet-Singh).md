@@ -19,3 +19,8 @@ serial communication testing
 no further addtions 
 2 doubts value of sensor not updating and problem in storing data
 
+
+day 4 
+
+serial communication achieved after storing data using interrupts but data is not consistent 
+

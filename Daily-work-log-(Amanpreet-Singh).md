@@ -1,26 +1,24 @@
-day 1
 
- tried to intall ubuntu --- failed
-  installed jdk
-installed netbeans
-java tutorials for beginners 
-java gui tutorials just started
+## June 17, 2016 
 
+1. serial communication achieved after storing data using interrupts but data is not consistent 
 
+## June 16, 2016 
 
-day 2 
-
-serial communication -- was sending 3 digits but only receving 2 ( solved by using delay )
-started gui tutorials for java
-
-day 3 
-
-serial communication testing 
-no further addtions 
-2 doubts value of sensor not updating and problem in storing data
+1. Serial communication testing no further additions 
+2. Two doubts - value of sensor not updating and problem in storing data
 
 
-day 4 
+## June 15, 2016 
 
-serial communication achieved after storing data using interrupts but data is not consistent 
+1. Serial communication -- was sending 3 digits but only recieving 2 (solved by using delay)
+2. Continued on with GUI tutorials for java
+
+
+## June 14, 2016
+
+1. Tried to intall Ubuntu --- failed installed JDK
+2. Installed NetBeans
+3. Java tutorials for beginners 
+4. Java GUI tutorials just started
 

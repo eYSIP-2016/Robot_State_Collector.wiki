@@ -9,4 +9,7 @@
 
 ## June 14, 2016  
 1. Installed Ubuntu 16.04 on my laptop.  
-2. Got familiar with Ubuntu.
+2. Got familiar with Ubuntu.  
+
+### **June 17,2016**  
+ started programming to store data using interrupt.  

@@ -1,7 +1,7 @@
 
 ## June 17, 2016 
 
-1. serial communication achieved after storing data using interrupts but data is not consistent 
+1. Serial communication achieved after storing data using interrupts but data is not consistent 
 
 ## June 16, 2016 
 

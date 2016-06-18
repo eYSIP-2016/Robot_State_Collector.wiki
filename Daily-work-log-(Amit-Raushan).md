@@ -1,6 +1,10 @@
-### **June 17,2016**  
- started programming to store data using interrupt.   
+### **June 18,2016**  
+1.learned queue using link list.  
+2.Able to store data using interrupt and link list but not able to restrict the number of times values to be stored.  
 
+
+### **June 17,2016**  
+ 1. Started programming to store data using interrupt.   
 
 ## June 16, 2016   
 1. Learned following topics from datasheet of ATMEGA2560.    

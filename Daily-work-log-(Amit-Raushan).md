@@ -1,4 +1,4 @@
- ### **JUne 19,2016**  
+ ### **June 19,2016**  
 1.successfully stored the data and also able to read the stored data on lcd just for checking.  
 
 ### **June 18,2016**  

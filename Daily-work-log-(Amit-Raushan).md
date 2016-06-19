@@ -1,6 +1,6 @@
 ### **June 18,2016**  
-1.learned queue using link list.  
-2.Able to store data using interrupt and link list but not able to restrict the number of times values to be stored.  
+1. Learned queue using link list.  
+2. Able to store data using interrupt and link list but not able to restrict the number of times values to be stored.  
 
 
 ### **June 17,2016**  

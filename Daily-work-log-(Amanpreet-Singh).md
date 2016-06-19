@@ -1,6 +1,6 @@
 
 ## June 18, 2016
-1. tried storing data for multiple sensors using interrupt
+1. Tried storing data for multiple sensors using interrupt
 
 ## June 17, 2016 
 

@@ -1,3 +1,6 @@
+ ### **JUne 19,2016**  
+1.successfully stored the data and also able to read the stored data on lcd just for checking.  
+
 ### **June 18,2016**  
 1. Learned queue using link list.  
 2. Able to store data using interrupt and link list but not able to restrict the number of times values to be stored.  

@@ -1,7 +1,11 @@
 
+## June 18, 2016
+1. tried storing data for multiple sensors using interrupt
+
 ## June 17, 2016 
 
 1. Serial communication achieved after storing data using interrupts but data is not consistent 
+2. Inconsistency removed 
 
 ## June 16, 2016 
 
@@ -11,7 +15,7 @@
 
 ## June 15, 2016 
 
-1. Serial communication -- was sending 3 digits but only recieving 2 (solved by using delay)
+1. Serial communication -- was sending 3 digits but only receiving 2 (solved by using delay)
 2. Continued on with GUI tutorials for java
 
 

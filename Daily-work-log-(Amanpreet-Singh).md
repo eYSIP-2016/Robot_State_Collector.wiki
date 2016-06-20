@@ -23,8 +23,8 @@
 
 ## June 14, 2016
 
-1. Tried to intall Ubuntu --- failed installed JDK
+1. Tried to intall Ubuntu -- failed
 2. Installed NetBeans
 3. Java tutorials for beginners 
 4. Java GUI tutorials just started
-
+5. Installed JDK

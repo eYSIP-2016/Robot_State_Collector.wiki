@@ -1,5 +1,6 @@
 ## June 20, 2016
 1. Started working on efficiently storing the sensor data 
+2. Introduced thresholds while storing data
 
 ## June 18, 2016
 1. Tried storing data for multiple sensors using interrupt

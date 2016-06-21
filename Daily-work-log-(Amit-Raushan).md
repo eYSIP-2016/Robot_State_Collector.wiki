@@ -1,6 +1,6 @@
 
-### June 21,2016  
-1.Exploring other methods to store data efficiently.
+### June 21,2016   
+1.Exploring other methods to store data efficiently.  
 2.Tried to run other codes in parallel with the our robot_state_collector code. 
 
 ### June 19,2016    

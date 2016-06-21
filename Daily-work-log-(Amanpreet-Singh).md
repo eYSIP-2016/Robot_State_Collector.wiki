@@ -1,5 +1,7 @@
 ## June 21, 2016
-1. Tried configuring XBEE
+1. Tried configuring XBEE - Completed configuration
+2. Serial comm achieved using XBEE
+3. Achieved parallel line following while sending data
 
 ## June 20, 2016
 1. Started working on efficiently storing the sensor data 

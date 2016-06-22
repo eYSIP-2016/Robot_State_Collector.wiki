@@ -1,7 +1,16 @@
 
+### June 22,2016  
+1.changed the timer4 from 1 sec to 0.5 sec successfully.  
+2.started to transmit the data through xbee with some bugs in receiving the character of data.   
+3.bug fixed and robot sate collector code is successfully executed in parallel with white line sensing code.  
+
 ### June 21,2016   
 1.Exploring other methods to store data efficiently.  
 2.Tried to run other codes in parallel with the our robot_state_collector code. 
+
+### June 20.2016  
+1.started working to store data more efficiently.  
+2.tried to run other codes like white line sensing parallel with state collector code but not successfully executed.  
 
 ### June 19,2016    
 1.successfully stored the data and also able to read the stored data on lcd just for checking.  

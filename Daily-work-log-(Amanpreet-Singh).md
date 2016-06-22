@@ -1,5 +1,6 @@
 ## June 22, 2016
 1. Sending data while running GD theme code.
+2. Continued on Gui tutorials
 
 ## June 21, 2016
 1. Tried configuring XBEE - Completed configuration

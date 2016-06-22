@@ -1,3 +1,6 @@
+## June 22, 2016
+1. Sending data while running GD theme code.
+
 ## June 21, 2016
 1. Tried configuring XBEE - Completed configuration
 2. Serial comm achieved using XBEE

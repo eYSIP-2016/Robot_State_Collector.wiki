@@ -1,4 +1,8 @@
 
+### June 23,2016    
+1.Installed MIKTEX 2.9 and winedt.  
+2.Prepared some slides of progress presentation_1.  
+
 ### June 22,2016  
 1.changed the timer4 from 1 sec to 0.5 sec successfully.  
 2.started to transmit the data through xbee with some bugs in receiving the character of data.   

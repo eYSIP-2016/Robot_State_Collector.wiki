@@ -1,3 +1,10 @@
+## June 24, 2016
+1.Added encryption feature to gui
+
+## June 23, 2016
+1. Continued on Gui tutorials
+2. Made a Gui for one way serial comm.
+
 ## June 22, 2016
 1. Sending data while running GD theme code.
 2. Continued on Gui tutorials

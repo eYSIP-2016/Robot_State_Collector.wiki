@@ -1,5 +1,5 @@
 ## June 24, 2016
-1.Added encryption feature to gui
+1. Added encryption feature to gui
 
 ## June 23, 2016
 1. Continued on Gui tutorials

@@ -1,3 +1,6 @@
+### June 24,2016  
+1.Learned about encryption.  
+2.Prepared progress presentation 1.  
 
 ### June 23,2016    
 1.Installed MIKTEX 2.9 and winedt.  

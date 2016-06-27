@@ -1,3 +1,8 @@
+### June 27,2016  
+1.Learned hashing,symmetric encryption & asymmetric encryption.  
+2.Learned AES & DES.   
+3.Documented the state collector code. 
+
 ### June 24,2016  
 1.Learned about encryption.  
 2.Prepared progress presentation 1.  

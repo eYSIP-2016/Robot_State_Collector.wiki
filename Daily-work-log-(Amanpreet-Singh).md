@@ -1,5 +1,6 @@
 ## June 28, 2016
 1. Implemented Hybrid en-cryptography for improved security
+2. Detailed study about AES algorithm
 
 ## June 27, 2016
 1. Added Decryption feature to the gui (will be removed later)

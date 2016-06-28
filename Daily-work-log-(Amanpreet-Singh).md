@@ -1,3 +1,6 @@
+## June 28, 2016
+1. Implemented Hybrid en-cryptography for improved security
+
 ## June 27, 2016
 1. Added Decryption feature to the gui (will be removed later)
 

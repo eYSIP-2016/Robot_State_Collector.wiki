@@ -1,3 +1,9 @@
+## June 27, 2016
+1. Added Decryption feature to the gui (will be removed later)
+
+## June 25, 2016
+1. tried implementing decryption 
+
 ## June 24, 2016
 1. Added encryption feature to gui
 

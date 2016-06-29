@@ -1,3 +1,10 @@
+### June 29,2016  
+1.Installed NetBeans IDE 8.1  
+2.Prepared for progress presentation 1.  
+
+### June 28,2016  
+1.Introduced velocity collection in state collection code.  
+
 ### June 27,2016  
 1.Learned hashing,symmetric encryption & asymmetric encryption.  
 2.Learned AES & DES.   

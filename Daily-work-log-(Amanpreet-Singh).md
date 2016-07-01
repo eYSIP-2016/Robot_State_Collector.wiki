@@ -1,3 +1,12 @@
+## July 1, 2016
+1. Studied about MD5 Checksum.
+
+## June 30, 2016
+1. implemented communication using java socket.
+
+## June 29, 2016
+1. Tried using java socket.
+
 ## June 28, 2016
 1. Implemented Hybrid en-cryptography for improved security
 2. Detailed study about AES algorithm

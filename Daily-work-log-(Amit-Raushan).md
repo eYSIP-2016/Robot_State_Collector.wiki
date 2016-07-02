@@ -1,3 +1,10 @@
+### July 1,2016  
+1.Attended the Entrepreneur workshop.    
+
+### June 30,2016  
+1.Studied about checksum.  
+2.Tried to configure my laptop as server through java socket code.  
+
 ### June 29,2016  
 1.Installed NetBeans IDE 8.1  
 2.Prepared for progress presentation 1.  

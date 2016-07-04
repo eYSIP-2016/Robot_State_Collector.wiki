@@ -1,3 +1,8 @@
+## July 4, 2016
+1. MD5 Checksum implemented on code.
+2. Digital Certificates implemented on code.
+3. Started studying about TIVA board.
+
 ## July 1, 2016
 1. Studied about MD5 Checksum.
 

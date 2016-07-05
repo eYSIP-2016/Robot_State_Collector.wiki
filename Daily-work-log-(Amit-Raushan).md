@@ -1,3 +1,14 @@
+### July 4,2016  
+1.Installed code composer studio.  
+2.Learned to create a new project in Code composer studio.  
+3.started to learn about TIVA C series board.  
+
+### July 3,2016  
+1.Attended the Entrepreneur workshop.  
+
+### July 2,2016  
+1.Attended the Entrepreneur workshop.  
+
 ### July 1,2016  
 1.Attended the Entrepreneur workshop.    
 

@@ -1,3 +1,6 @@
+## July 5, 2016
+1. Started implementing basic codes on TIVA board.
+
 ## July 4, 2016
 1. MD5 Checksum implemented on code.
 2. Digital Certificates implemented on code.

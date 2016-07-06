@@ -1,5 +1,9 @@
 ## July 5, 2016
+1. Implemented PWM controlled DC motors with TIVA board.
+
+## July 5, 2016
 1. Started implementing basic codes on TIVA board.
+2. Used buzzer with the help of TIVA board.
 
 ## July 4, 2016
 1. MD5 Checksum implemented on code.

@@ -1,4 +1,4 @@
-## July 5, 2016
+## July 6, 2016
 1. Implemented PWM controlled DC motors with TIVA board.
 
 ## July 5, 2016

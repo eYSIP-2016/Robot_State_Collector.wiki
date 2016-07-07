@@ -1,3 +1,10 @@
+### July 6,2016  
+1.Interfaced Motor driver,motor & buzzer with Tiva board.  
+2.Tried to implement Timer Interrupt in Tiva board.  
+ 
+### July 5,2016  
+1.Tried with basic examples code of TIVA board.  
+
 ### July 4,2016  
 1.Installed code composer studio.  
 2.Learned to create a new project in Code composer studio.  

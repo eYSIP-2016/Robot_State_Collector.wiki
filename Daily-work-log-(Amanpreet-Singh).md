@@ -1,3 +1,7 @@
+## July 7, 2016
+1. Used Sharp Sensor and White Line Sensor on TIVA board.
+2. Configured LCD with TIVA board.
+
 ## July 6, 2016
 1. Implemented PWM controlled DC motors with TIVA board.
 

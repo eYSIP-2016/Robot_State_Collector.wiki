@@ -1,3 +1,11 @@
+### July 8,2016  
+1.Interfaced position encoder and xbee module with Tiva board.  
+2.Simultaneously interfaced motor driver,lcd,position encoder & xbee module.  
+
+### July 7,2016  
+1.Implemented timer interrupt in Tiva board.  
+2.Interfaced white line sensor & lcd in 8-bit mode.  
+
 ### July 6,2016  
 1.Interfaced Motor driver,motor & buzzer with Tiva board.  
 2.Tried to implement Timer Interrupt in Tiva board.  

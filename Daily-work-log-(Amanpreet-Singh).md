@@ -1,3 +1,7 @@
+## July 8, 2016
+1. Used XBEE on TIVA board.
+2. Tried to use position encoders with TIVA board.
+
 ## July 7, 2016
 1. Used Sharp Sensor and White Line Sensor on TIVA board.
 2. Configured LCD with TIVA board.

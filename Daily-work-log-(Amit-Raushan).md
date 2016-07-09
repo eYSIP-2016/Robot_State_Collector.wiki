@@ -1,3 +1,6 @@
+### July 9,2016  
+1.soldered & assembled different components to make a bot using Tiva board.  
+
 ### July 8,2016  
 1.Interfaced position encoder and xbee module with Tiva board.  
 2.Simultaneously interfaced motor driver,lcd,position encoder & xbee module.  

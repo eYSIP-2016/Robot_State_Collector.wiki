@@ -1,3 +1,9 @@
+## July 11, 2016
+1. Combined the code for parallel usage of all the components. 
+
+## July 9, 2016
+1. Assembled the bot.
+
 ## July 8, 2016
 1. Used XBEE on TIVA board.
 2. Tried to use position encoders with TIVA board.

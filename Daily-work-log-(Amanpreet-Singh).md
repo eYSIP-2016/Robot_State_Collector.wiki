@@ -1,5 +1,6 @@
 ## July 11, 2016
 1. Combined the code for parallel usage of all the components. 
+2. Started studying about timers in TIVA board
 
 ## July 9, 2016
 1. Assembled the bot.

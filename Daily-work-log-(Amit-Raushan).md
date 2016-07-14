@@ -5,8 +5,9 @@
 ### July 12,2016  
 1.Included timer interrupt in state collection code of Tiva board.    
 2.Still facing problem in giving power supply to tiva board with battery.  
-  -When power is given through usb port by laptop, bot properly works but when we use 7805 to give power to tiva ,bot           
-   restarts after certain time.  
+  -When power is given through usb port by laptop, bot properly works but when we use  
+  7805 to give power to tiva ,bot restarts after certain time.   
+
 ### July 11,2016  
 1.Completed assembling of 2 dc motor,3 white line sensor,1 sharp sensor, xbee module & lcd with Tiva board.  
 2.Faced problem in giving power to tiva board by converting 12v to 5v through 7805.  

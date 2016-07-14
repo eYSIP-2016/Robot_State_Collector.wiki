@@ -1,3 +1,16 @@
+### July 13,2016  
+1.Made header file for state collection code of firebird V.  
+2.Used lm3237 to resolve the power problem of tiva board.  
+
+### July 12,2016  
+1.Included timer interrupt in state collection code of Tiva board.    
+2.Still facing problem in giving power supply to tiva board with battery.  
+  -When power is given through usb port by laptop, bot properly works but when we use 7805 to give power to tiva ,bot           
+   restarts after certain time.  
+### July 11,2016  
+1.Completed assembling of 2 dc motor,3 white line sensor,1 sharp sensor, xbee module & lcd with Tiva board.  
+2.Faced problem in giving power to tiva board by converting 12v to 5v through 7805.  
+
 ### July 9,2016  
 1.soldered & assembled different components to make a bot using Tiva board.  
 

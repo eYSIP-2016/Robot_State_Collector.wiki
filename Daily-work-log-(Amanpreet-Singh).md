@@ -1,3 +1,15 @@
+## July 14, 2016
+1. Made a login page for the GUI.
+2. Worked on a few ideas regarding security.
+
+## July 13, 2016
+1. Resolved the power issue by providing power from micro USB.
+2. Started Documentation. 
+
+## July 12, 2016
+1. Started soldering all the components together. 
+2. Power issue -- robot restarts every few seconds.
+
 ## July 11, 2016
 1. Combined the code for parallel usage of all the components. 
 2. Started studying about timers in TIVA board

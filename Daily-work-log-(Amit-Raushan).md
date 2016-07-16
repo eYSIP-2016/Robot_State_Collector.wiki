@@ -1,6 +1,11 @@
-### July 13,2016  
-1.Made header file for state collection code of firebird V.  
-2.Used lm3237 to resolve the power problem of tiva board.  
+### July 15,2016  
+1.Started documentation of state collection code of firebird.  
+
+### July 14,2016  
+1.Made header file for state collection code of firebird V. 
+
+### July 13,2016   
+1.Used lm3237 to resolve the power problem of tiva board.  
 
 ### July 12,2016  
 1.Included timer interrupt in state collection code of Tiva board.    

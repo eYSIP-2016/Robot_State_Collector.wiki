@@ -1,3 +1,11 @@
+## July 16, 2016
+1. Removed a few bugs from GUI. (no need to restart the code after bad login)
+2. GUI now displays team ID.
+
+## July 15, 2016
+1. Reinstated md5 checksum in GUI.
+2. Started Documentation. 
+
 ## July 14, 2016
 1. Made a login page for the GUI.
 2. Worked on a few ideas regarding security.

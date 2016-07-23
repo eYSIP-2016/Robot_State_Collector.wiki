@@ -1,5 +1,5 @@
 ### July 19 to July 23, 2016   
-1.Documented code of Fire Bird V.  
+1.Documented Github Code.  
 2.Prepared Report.  
 3.Prepared Tiva manual. 
 

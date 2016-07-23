@@ -1,3 +1,8 @@
+## July 16, 2016 - July 23, 2016
+1. Documentation.
+2. Bug Fixes.
+3. Report
+
 ## July 16, 2016
 1. Removed a few bugs from GUI. (no need to restart the code after bad login)
 2. GUI now displays team ID.

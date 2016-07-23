@@ -1,3 +1,8 @@
+### July 19 to July 23, 2016   
+1.Documented code of Fire Bird V.  
+2.Prepared Report.  
+3.Prepared Tiva manual. 
+
 ### July 18,2016  
 1.Added readme file on github.  
 2.modified GUI of state collection.  
